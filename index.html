@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى عزة ❤️</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+body{
+background:#07070c;
+color:white;
+overflow-x:hidden;
+text-align: center;
+}
+
+/* ===== CINEMATIC BACKGROUND ===== */
+.bg-gradient{
+position:fixed;
+width:100%;height:100%;
+background:radial-gradient(circle at top,#ff3d7f33,#07070c 60%);
+z-index:-3;
+}
+
+canvas{
+position:fixed;
+top:0;left:0;
+z-index:-2;
+}
+
+/* ===== INTRO ===== */
+.intro{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.intro h1{
+font-size:70px;
+color:#ff3d7f;
+text-shadow:0 0 25px #ff3d7f;
+animation:fadeIn 2s ease;
+}
+
+.intro p{
+margin-top:20px;
+font-size:22px;
+opacity:0.85;
+max-width:650px;
+line-height: 1.6;
+}
+
+.btn{
+margin-top:30px;
+padding:14px 35px;
+border:none;
+border-radius:40px;
+background:linear-gradient(45deg,#ff3d7f,#ff7aa2);
+color:white;
+font-size:20px;
+cursor:pointer;
+box-shadow:0 0 25px #ff3d7f;
+transition:0.3s;
+font-weight: bold;
+}
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 60px #ff3d7f;
+}
+
+/* ===== SECTIONS ===== */
+section{
+padding:90px 10%;
+}
+
+h2{
+font-size:45px;
+margin-bottom:30px;
+color:#ff3d7f;
+text-shadow:0 0 15px #ff3d7f;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+padding:30px;
+border-radius:20px;
+margin:20px auto;
+max-width: 800px;
+backdrop-filter:blur(12px);
+transition:0.4s;
+box-shadow:0 0 15px rgba(255,61,127,0.2);
+font-size: 20px;
+line-height: 1.8;
+}
+.card:hover{
+transform:translateY(-8px) scale(1.02);
+box-shadow:0 0 35px #ff3d7f;
+}
+
+/* ===== GALLERY ===== */
+.gallery{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.gallery img{
+width:250px;
+height:300px;
+object-fit:cover;
+border-radius:15px;
+cursor:pointer;
+transition:0.4s;
+border: 2px solid rgba(255,61,127,0.3);
+}
+.gallery img:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px #ff3d7f;
+}
+
+/* fullscreen image */
+#modal{
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.9);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:10;
+}
+#modal img{
+max-width:85%;
+max-height: 85%;
+border-radius:15px;
+box-shadow:0 0 40px #ff3d7f;
+}
+
+/* ===== MUSIC ===== */
+.music{
+margin-top:20px;
+}
+.music button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff3d7f;
+color:white;
+cursor:pointer;
+box-shadow:0 0 20px #ff3d7f;
+font-size: 16px;
+font-weight: bold;
+}
+
+/* ===== FLOATING HEARTS ===== */
+.heart{
+position:fixed;
+color:#ff3d7f;
+font-size:18px;
+animation:fall 6s linear infinite;
+pointer-events: none;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh);opacity:1}
+100%{transform:translateY(110vh);opacity:0}
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+footer{
+padding:40px;
+opacity:0.6;
+font-size: 14px;
+}
+</style></head>
+<body><div class="bg-gradient"></div>
+<canvas id="particles"></canvas>
+
+<div class="intro">
+<h1>إلى عزة حبيبت قلبي❤️</h1>
+<p>دامش موقع عادي دي اقل حاجه اقدمهالك ... هذه مشاعر صِيغت لتكون قصة، صُنعت خصيصاً لكِ وحدكِ.</p>
+<button class="btn" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">ادخلي إلى عالمنا 💌</button>
+
+<div class="music">
+<button onclick="playMusic()">▶ شغلي الغنيه دي الاول</button>
+<audio id="audio">
+<source src="habet_ganna.mP3" type="audio/mpeg">
+</audio>
+</div>
+</div>
+
+<section id="story">
+<h2>حكايتنا ❤️</h2>
+<div class="card">هناك أشخاص يدخلون حياتنا فيغيرون كل شيء... وأنتِ كنتِ هذا الشخص.</div>
+<div class="card">كل لحظة معكِ تصبح ذكرى لا تُنسى أبداً في قلبي.</div>
+<div class="card">لقد حوّلتِ الأيام العادية إلى شيء في غاية الجمال بمجرد وجودك.</div>
+</section>
+
+<section>
+<h2>لماذا عزة؟ 🌸</h2>
+<div class="card">لأن ابتسامتك تمنحني شعوراً بالسلام والسكينة.</div>
+<div class="card">لأن وجودك يجعل كل شيء حولنا يبدو أجمل وأفضل.</div>
+<div class="card">لأنكِ ببساطة... إنسانة لا تتكرر مرتين.</div>
+</section>
+
+<section>
+<h2>بصي حلاوتك📸</h2>
+<div class="gallery">
+<img src="img1.jpg.jpeg" onclick="openImg(this.src)">
+<img src="img2.jpg.jpeg" onclick="openImg(this.src)">
+</div>
+</section>
+
+<section>
+<h2>رسالتي الأخيرة 💌</h2>
+<div class="card">
+مهما أخذتنا الحياة ومهما طالت المسافات... ستظلين دائماً في مكان خاص جداً داخل قلبي ❤️
+</div>
+</section>
+
+<footer> بحبك يا عزه اوي❤️</footer>
+
+<div id="modal" onclick="this.style.display='none'"><img id="modalImg"></div>
+
+<script>
+// particles
+const canvas=document.getElementById('particles');
+const ctx=canvas.getContext('2d');
+canvas.width=innerWidth;
+canvas.height=innerHeight;
+
+let dots=[];
+for(let i=0;i<120;i++){
+dots.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,vx:Math.random()-0.5,vy:Math.random()-0.5});
+}
+
+function draw(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+ctx.fillStyle="#ff3d7f";
+
+dots.forEach(d=>{
+d.x+=d.vx;
+d.y+=d.vy;
+if(d.x<0)d.x=canvas.width;
+if(d.y<0)d.y=canvas.height;
+if(d.x>canvas.width)d.x=0;
+if(d.y>canvas.height)d.y=0;
+ctx.fillRect(d.x,d.y,2,2);
+});
+requestAnimationFrame(draw);
+}
+draw();
+
+// hearts
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},250);
+
+// music function
+function playMusic(){
+    var audio = document.getElementById('audio');
+    audio.play().catch(function(error) {
+        console.log("التشغيل التلقائي محظور، يرجى التفاعل مع الصفحة أولاً.");
+    });
+}
+
+// gallery
+function openImg(src){
+document.getElementById('modal').style.display='flex';
+document.getElementById('modalImg').src=src;
+}
+</script></body>
+</html>
